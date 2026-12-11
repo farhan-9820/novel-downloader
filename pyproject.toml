@@ -1,0 +1,21 @@
+[project]
+name = "novel-downloader"
+version = "0.1.0"
+description = "A local web app that downloads web novels chapter by chapter and turns them into EPUBs, with a resumable download queue."
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "ebooklib>=0.20",
+    "flask>=3.0.3",
+    "scrapling[fetchers]>=0.2.8",
+    "trafilatura>=2.0.0",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=8.3.5",
+]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]

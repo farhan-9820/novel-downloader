@@ -1,0 +1,18 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+jobs.json
+jobs.tmp
+.pytest_cache/
+
+# Your local data
+settings.json
+downloads/
+context.md
